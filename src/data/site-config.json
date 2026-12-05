@@ -1,0 +1,112 @@
+{
+  "businessName": "مؤسسة العنود للديكور في الرياض",
+  "shortName": "مؤسسة العنود للديكور",
+  "city": "الرياض",
+  "targetAreas": "شمال الرياض والأحياء الراقية بالرياض (الملقا، النرجس، الياسمين، حطين، العقيق، الصحافة، القيروان، العارض، النخيل، الغدير، الربيع، الندى، الوادي، العليا)",
+  "description": "مؤسسة العنود المختصة في الرياض بتنفيذ جميع أعمال الدهانات الداخلية والخارجية بكل أنواعها وتنفيذ جميع أنواع الديكورات حسب الطلب للمجالس والمداخل وخلفيات الشاشات وغرف النوم وترميم وتشطيب الشقق والفلل والمباني بالرياض بأسعار مخفضة ومنافسة وجودة عمل وإتقان ومصداقية تعامل مع ضمان تنفيذ إحترافي",
+  "phone": "0501222387",
+  "phoneInternational": "966501222387",
+  "whatsappNumber": "966501222387",
+  "whatsappDefaultMessage": "السلام عليكم، جيتك من قوقل لطلب خدمة ",
+  "freeInspection": true,
+  "freeInspectionText": "معاينة مجانية للموقع وتحديد التكلفة بدقة قبل التنفيذ",
+  "warranty": "ضمان تركيب وتنفيذ حسب الطلب بدقة وخبرة واحترافية مع المحافظة على المكان والأثاث أثناء التنفيذ",
+  "features": [
+    "دقة المواعيد",
+    "نظافة الموقع",
+    "إتقان العمل",
+    "مصداقية في التعامل",
+    "سرعة في الإنجاز",
+    "أسعار مناسبة ومخفضة",
+    "معاينة مجانية"
+  ],
+  "domain": "https://alanoud-decor.pages.dev",
+  "logo": "/images/logo_result.webp",
+  "ogImage": "logowa.jpeg",
+  "themeColor": "#172536",
+  "googleAds": {
+    "conversionId": "",
+    "labels": {
+      "call": "",
+      "whatsapp": "",
+      "form_whatsapp": ""
+    }
+  },
+  "developer": {
+    "name": "مؤسسة mix للمواقع والإعلانات",
+    "whatsappNumber": "966578539687",
+    "whatsappMessage": "السلام عليكم، أرغب في الاستفسار عن تصميم وتطوير موقع إلكتروني برمجي وربطه بإعلانات قوقل."
+  },
+  "excludedPhones": [
+    "966578539687",
+    "0578539687"
+  ],
+  "services": [
+    {
+      "id": "interior-paints",
+      "title": "تنفيذ دهانات داخلية بأنواعها مع معجون وتأسيس",
+      "shortTitle": "دهانات داخلية",
+      "url": "/interior-paints/"
+    },
+    {
+      "id": "exterior-paints",
+      "title": "تنفيذ بوية واجهات خارجية بأنواعها بروفايل وعسيب ورشة أمريكية وجرانيت",
+      "shortTitle": "بوية واجهات خارجية",
+      "url": "/exterior-paints/"
+    },
+    {
+      "id": "mirrors-decor",
+      "title": "تفصيل وتركيب مرايا ديكور بأي شكل حسب الطلب",
+      "shortTitle": "مرايا ديكور",
+      "url": "/mirrors-decor/"
+    },
+    {
+      "id": "renovation-finishing",
+      "title": "ترميم وتشطيب شقق ومباني وتسليم مفتاح فريق خبير",
+      "shortTitle": "ترميم وتشطيب",
+      "url": "/renovation-finishing/"
+    },
+    {
+      "id": "wallpaper",
+      "title": "تركيب ورق جدران لفات ومناظر ولنن فندقي تركيب بدون فواصل",
+      "shortTitle": "ورق جدران",
+      "url": "/wallpaper/"
+    },
+    {
+      "id": "parquet",
+      "title": "تركيب باركيه خشبي وهرمي وضد الماء SPC بسعر مناسب",
+      "shortTitle": "تركيب باركيه",
+      "url": "/parquet/"
+    },
+    {
+      "id": "roof-insulation",
+      "title": "تنفيذ عزل أسطح مائي وحراري مضمون",
+      "shortTitle": "عزل أسطح",
+      "url": "/roof-insulation/"
+    },
+    {
+      "id": "gypsum-board",
+      "title": "تركيب جبس بورد سقف وجدران وقواطع بأي شكل",
+      "shortTitle": "جبس بورد",
+      "url": "/gypsum-board/"
+    },
+    {
+      "id": "marble-alternative",
+      "title": "تركيب ألواح بديل رخام",
+      "shortTitle": "بديل رخام",
+      "url": "/marble-alternative/"
+    },
+    {
+      "id": "wood-alternative",
+      "title": "تركيب ألواح بديل خشب",
+      "shortTitle": "بديل خشب",
+      "url": "/wood-alternative/"
+    },
+    {
+      "id": "chipboard-alternative",
+      "title": "تركيب بديل شيبورد شاشات ومجالس وغرف نوم",
+      "shortTitle": "بديل شيبورد",
+      "url": "/chipboard-alternative/"
+    }
+  ]
+}
