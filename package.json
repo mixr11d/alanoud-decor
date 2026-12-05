@@ -1,0 +1,13 @@
+{
+  "name": "alanoud-decor-riyadh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "الموقع الرسمي لمؤسسة العنود للديكور في الرياض - دهانات داخلية وخارجية وديكورات وترميم",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.js"
+  }
+}
